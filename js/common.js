@@ -69,3 +69,38 @@
     update();
   });
 })();
+
+// 블로그 목록: 분류·디자이너 버튼으로 글 골라 보기 (2026-12-18 추가 · 본사 규칙 7절 예외, 원장 요청)
+(function(){
+  var list = document.getElementById('blogList');
+  var empty = document.getElementById('blogEmpty');
+  if(!list) return;
+  var cat = 'all', des = '';
+  function update(){
+    var n = 0;
+    list.querySelectorAll('.blog-card').forEach(function(c){
+      var meta = c.querySelector('.bc-meta');
+      var ok = (cat === 'all' || c.getAttribute('data-cat') === cat) && (!des || (meta && meta.textContent.indexOf(des) > -1));
+      c.hidden = !ok;
+      if(ok) n++;
+    });
+    if(empty) empty.hidden = n > 0;
+  }
+  document.querySelectorAll('.blog-cats button').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.querySelectorAll('.blog-cats button').forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      cat = b.getAttribute('data-cat');
+      update();
+    });
+  });
+  document.querySelectorAll('.blog-designers button').forEach(function(b){
+    b.addEventListener('click', function(){
+      var on = b.getAttribute('aria-pressed') !== 'true';
+      document.querySelectorAll('.blog-designers button').forEach(function(x){ x.setAttribute('aria-pressed', 'false'); });
+      if(on) b.setAttribute('aria-pressed', 'true');
+      des = on ? b.getAttribute('data-designer') : '';
+      update();
+    });
+  });
+  update();
+})();

@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://riahn-gwacheon.kr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://riahn-gwacheon.kr/en/"/>
@@ -43,7 +43,7 @@
   </url>
   <url>
     <loc>https://riahn-gwacheon.kr/cut/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/cut/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://riahn-gwacheon.kr/en/cut/"/>
@@ -83,7 +83,7 @@
   </url>
   <url>
     <loc>https://riahn-gwacheon.kr/perm/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/perm/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://riahn-gwacheon.kr/en/perm/"/>
@@ -123,7 +123,7 @@
   </url>
   <url>
     <loc>https://riahn-gwacheon.kr/color/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/color/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://riahn-gwacheon.kr/en/color/"/>
@@ -163,7 +163,7 @@
   </url>
   <url>
     <loc>https://riahn-gwacheon.kr/clinic/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/clinic/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://riahn-gwacheon.kr/en/clinic/"/>
@@ -203,7 +203,7 @@
   </url>
   <url>
     <loc>https://riahn-gwacheon.kr/designers/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/designers/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://riahn-gwacheon.kr/en/designers/"/>
@@ -243,7 +243,7 @@
   </url>
   <url>
     <loc>https://riahn-gwacheon.kr/gallery/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/gallery/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://riahn-gwacheon.kr/en/gallery/"/>
@@ -283,7 +283,7 @@
   </url>
   <url>
     <loc>https://riahn-gwacheon.kr/faq/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/faq/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://riahn-gwacheon.kr/en/faq/"/>
@@ -323,7 +323,7 @@
   </url>
   <url>
     <loc>https://riahn-gwacheon.kr/location/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/location/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://riahn-gwacheon.kr/en/location/"/>
@@ -363,9 +363,16 @@
   </url>
   <url>
     <loc>https://riahn-gwacheon.kr/recruit/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/recruit/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-gwacheon.kr/recruit/"/>
+  </url>
+  <url>
+    <loc>https://riahn-gwacheon.kr/blog/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-gwacheon.kr/blog/"/>
   </url>
 </urlset>
