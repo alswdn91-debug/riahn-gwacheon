@@ -375,4 +375,11 @@
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-gwacheon.kr/blog/"/>
   </url>
+  <url>
+    <loc>https://riahn-gwacheon.kr/blog/jelly-hippie-perm/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/blog/jelly-hippie-perm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-gwacheon.kr/blog/jelly-hippie-perm/"/>
+  </url>
 </urlset>
