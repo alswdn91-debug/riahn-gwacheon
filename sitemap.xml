@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://riahn-gwacheon.kr/blog/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-gwacheon.kr/blog/"/>
@@ -381,5 +381,12 @@
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/blog/jelly-hippie-perm/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-gwacheon.kr/blog/jelly-hippie-perm/"/>
+  </url>
+  <url>
+    <loc>https://riahn-gwacheon.kr/blog/style-yeonhee/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/blog/style-yeonhee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-gwacheon.kr/blog/style-yeonhee/"/>
   </url>
 </urlset>

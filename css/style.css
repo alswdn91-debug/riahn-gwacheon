@@ -716,3 +716,11 @@ html.pf-open,html.pf-open body{overflow:hidden}
 .post .post-source{font-size:13.5px;color:var(--ink-soft);line-height:1.7}
 .post-foot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:22px 0 0;font-size:14px}
 .post-foot a{color:var(--accent-dark);border-bottom:1px solid var(--line)}
+
+/* 블로그 글 사진 모음 (2026-12-24) */
+.post-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 12px;margin:16px 0 24px}
+@media(min-width:640px){.post-grid{grid-template-columns:repeat(3,1fr)}}
+.post-grid figure{margin:0}
+.post-grid img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+.post-grid figcaption{font-size:13px;line-height:1.55;margin-top:7px;color:var(--ink-soft)}
+.post-grid figcaption b{display:block;color:var(--ink);font-size:14.5px;margin-bottom:2px}
