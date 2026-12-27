@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://riahn-gwacheon.kr/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-gwacheon.kr/blog/"/>
@@ -388,5 +388,12 @@
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/blog/yeonhee-bob-cut/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-gwacheon.kr/blog/yeonhee-bob-cut/"/>
+  </url>
+  <url>
+    <loc>https://riahn-gwacheon.kr/blog/garam-cut-5/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/blog/garam-cut-5/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-gwacheon.kr/blog/garam-cut-5/"/>
   </url>
 </urlset>
