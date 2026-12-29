@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://riahn-gwacheon.kr/blog/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-gwacheon.kr/blog/"/>
@@ -402,5 +402,12 @@
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/blog/yerin-perm-3/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-gwacheon.kr/blog/yerin-perm-3/"/>
+  </url>
+  <url>
+    <loc>https://riahn-gwacheon.kr/blog/minju-cut-17/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko"        href="https://riahn-gwacheon.kr/blog/minju-cut-17/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-gwacheon.kr/blog/minju-cut-17/"/>
   </url>
 </urlset>
